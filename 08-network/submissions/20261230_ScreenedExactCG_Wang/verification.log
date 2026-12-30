@@ -1,0 +1,32 @@
+QOBLIB 08-network — verification log
+date (UTC): 2026-12-30 08:00:15Z
+checker: 08-network/check at QOBLIB main commit 55384509a610f040bea517a6c16079ce5c4edf0d, built with cargo --release
+demand file: 08-network/instances/demand.txt from the same commit (sha256 91fa7738abc41a81d224ba0699639a1ce988831858ce643a1580430e5fe27fc7)
+
+$ check_network 19 demand.txt network19_solution.sol
+Computed maximum flow: 475206
+Solution objective value: 475206
+VALID: Solution successfully verified
+EXIT_CODE=0
+sha256 d07c09396a96ebfcefe2f6b16a5cf263eb54eea74dbefa19adf724cf3a559203
+
+$ check_network 22 demand.txt network22_solution.sol
+Computed maximum flow: 591300
+Solution objective value: 591300
+VALID: Solution successfully verified
+EXIT_CODE=0
+sha256 8ffee5bc70c13ad182213d7e8270d05316e9a690d548a4092145fa2a669ce843
+
+$ check_network 23 demand.txt network23_solution.sol
+Computed maximum flow: 629928
+Solution objective value: 629928
+VALID: Solution successfully verified
+EXIT_CODE=0
+sha256 ee59e4304b869ec998bb58843e117d3ec65435c411c34a0961395181f6716d24
+
+$ check_network 24 demand.txt network24_solution.sol
+Computed maximum flow: 653389
+Solution objective value: 653389
+VALID: Solution successfully verified
+EXIT_CODE=0
+sha256 c96a21c3e9741ed0204013775e13187e6855cb10e392a6d9a04624b5240f4c77
